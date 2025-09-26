@@ -38,3 +38,5 @@ client.getAll({ filters, api_version: 'v2' })
   .then(result => console.log(result))
   .catch(error => console.error(error));
 //https://docs.mem0.ai/api-reference/memory/v2-get-memories
+
+//it remembers context automatically,summarizes past interactions
