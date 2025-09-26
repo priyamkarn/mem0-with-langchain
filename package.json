@@ -1,0 +1,20 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^0.3.77",
+    "@langchain/google-gauth": "^0.2.18",
+    "@mem0/vercel-ai-provider": "^2.0.3",
+    "express": "^5.1.0",
+    "mem0ai": "^2.1.38"
+  }
+}
